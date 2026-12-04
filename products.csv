@@ -1,0 +1,51 @@
+sku_id,sku_name,category,mrp,shelf_life_days,perishable
+P001,Ponni Raw Rice 5kg,Staples,22.0,365,False
+P002,Idli Rice 5kg,Staples,55.0,365,False
+P003,Toor Dal 1kg,Staples,260.0,365,False
+P004,Urad Dal 1kg,Staples,55.0,365,False
+P005,Sunflower Oil 1L,Staples,30.0,365,False
+P006,Groundnut Oil 1L,Staples,180.0,365,False
+P007,Sugar 1kg,Staples,180.0,365,False
+P008,Atta 5kg,Staples,60.0,365,False
+P009,Rava 1kg,Staples,180.0,365,False
+P010,Salt 1kg,Staples,145.0,365,False
+P011,Toned Milk 500ml,Dairy,99.0,4,True
+P012,Curd 500g,Dairy,45.0,4,True
+P013,Paneer 200g,Dairy,99.0,4,True
+P014,Ghee 500ml,Dairy,120.0,4,True
+P015,Butter 100g,Dairy,320.0,4,True
+P016,Buttermilk 200ml,Dairy,180.0,4,True
+P017,Filter Coffee Powder 500g,Beverages,450.0,365,False
+P018,Tea Dust 250g,Beverages,30.0,365,False
+P019,Cola 750ml,Beverages,60.0,365,False
+P020,Mango Drink 600ml,Beverages,145.0,365,False
+P021,Packaged Water 1L,Beverages,145.0,365,False
+P022,Health Drink 500g,Beverages,320.0,365,False
+P023,Murukku 200g,Snacks,210.0,365,False
+P024,Potato Chips 52g,Snacks,22.0,365,False
+P025,Biscuits Marie 250g,Snacks,180.0,365,False
+P026,Cream Biscuits 120g,Snacks,450.0,365,False
+P027,Mixture 200g,Snacks,30.0,365,False
+P028,Instant Noodles 4-pack,Snacks,260.0,365,False
+P029,Banana Robusta 1kg,Fresh,99.0,5,True
+P030,Onion 1kg,Fresh,45.0,5,True
+P031,Tomato 1kg,Fresh,120.0,5,True
+P032,Potato 1kg,Fresh,60.0,5,True
+P033,Coconut each,Fresh,560.0,5,True
+P034,Green Chilli 250g,Fresh,22.0,5,True
+P035,Bath Soap 4-pack,Personal Care,450.0,365,False
+P036,Shampoo 180ml,Personal Care,180.0,365,False
+P037,Toothpaste 150g,Personal Care,210.0,365,False
+P038,Coconut Hair Oil 200ml,Personal Care,99.0,365,False
+P039,Face Wash 100ml,Personal Care,60.0,365,False
+P040,Detergent Powder 1kg,Home Care,260.0,365,False
+P041,Dishwash Bar,Home Care,22.0,365,False
+P042,Floor Cleaner 1L,Home Care,55.0,365,False
+P043,Mosquito Coil 10s,Home Care,55.0,365,False
+P044,Agarbatti 100g,Home Care,85.0,365,False
+P045,Sweets Gift Box 500g,Festive,45.0,365,False
+P046,Dry Fruits Box 250g,Festive,45.0,365,False
+P047,Pooja Kit,Festive,55.0,365,False
+P048,Diya Set 12pcs,Festive,180.0,365,False
+P049,Crackers Gift Box,Festive,60.0,365,False
+P050,Kolam Powder 1kg,Festive,320.0,365,False

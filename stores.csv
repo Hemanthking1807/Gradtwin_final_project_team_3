@@ -1,0 +1,11 @@
+store_id,city,format,area_sqft,opened_on
+S01,Chennai,Hypermarket,42000,2016-04-10
+S02,Chennai,Supermarket,18000,2018-08-15
+S03,Coimbatore,Hypermarket,38000,2017-01-20
+S04,Madurai,Supermarket,16000,2019-06-05
+S05,Tiruchirappalli,Supermarket,15000,2019-11-12
+S06,Salem,Express,6000,2021-02-01
+S07,Coimbatore,Supermarket,17000,2020-07-17
+S08,Tirunelveli,Express,5500,2022-03-03
+S09,Erode,Express,6500,2022-09-09
+S10,Chennai,Supermarket,19000,2024-11-01
